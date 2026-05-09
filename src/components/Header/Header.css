@@ -1,0 +1,43 @@
+.header {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.header__toolbar {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header__logo {
+  cursor: pointer;
+}
+
+.header__center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.header__profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 768px) {
+  .header__center {
+    display: none;
+  }
+  .header__right > button:first-of-type {
+    display: none;
+  }
+}

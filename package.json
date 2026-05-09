@@ -1,0 +1,62 @@
+{
+  "name": "airbnb-clone",
+  "version": "1.0.0",
+  "description": "A full-stack Airbnb Clone built with React, Node.js, Express, and MongoDB featuring geolocation search, date-range filtering, and real-time map integration.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "server": "node server/index.js",
+    "server:dev": "nodemon server/index.js",
+    "dev": "concurrently \"npm run server:dev\" \"npm start\"",
+    "lint": "eslint src/ server/ --ext .js,.jsx",
+    "seed": "node server/seed.js"
+  },
+  "proxy": "http://localhost:5000",
+  "dependencies": {
+    "@date-io/date-fns": "^2.17.0",
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "@mui/icons-material": "^5.14.18",
+    "@mui/material": "^5.14.18",
+    "@mui/x-date-pickers": "^6.18.2",
+    "axios": "^1.6.2",
+    "date-fns": "^2.30.0",
+    "leaflet": "^1.9.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-leaflet": "^4.2.1",
+    "react-router-dom": "^6.20.1",
+    "react-scripts": "5.0.1",
+    "web-vitals": "^3.5.2"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.1.4",
+    "@testing-library/react": "^14.1.2",
+    "@testing-library/user-event": "^14.5.1",
+    "concurrently": "^8.2.2",
+    "eslint": "^8.54.0",
+    "nodemon": "^3.0.2"
+  },
+  "serverDependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.4",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.2",
+    "morgan": "^1.10.0",
+    "compression": "^1.7.4"
+  },
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  },
+  "keywords": ["airbnb", "clone", "react", "mongodb", "express", "material-ui", "geolocation"],
+  "author": "Abhishek Gupta",
+  "license": "MIT"
+}
